@@ -1,0 +1,153 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    transition: background 0.3s, color 0.3s;
+}
+.container {
+    max-width: 340px;
+    margin: 32px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.09);
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+input, button {
+    font-size: 1.06em;
+    margin-top: 2px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+input:focus, button:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+button {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 8px;
+    transition: background 0.15s;
+}
+button:hover, button:focus {
+    background: #218838;
+}
+#result {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+#result:focus {
+    outline: none;
+}
+#result.error {
+    color: #d93025;
+}
+@media (max-width: 480px) {
+    .container {
+        max-width: 98vw;
+        padding: 18px 4vw;
+    }
+    input, button {
+        font-size: 1em;
+        padding: 9px;
+    }
+}
+.dark-mode {
+    background: #181824;
+    color: #fafafa;
+}
+.dark-mode .container {
+    background: #282841;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+}
+.dark-mode input, .dark-mode button {
+    background: #333355;
+    color: #fafafa;
+    border: 1px solid #444466;
+}
+.dark-mode input:focus, .dark-mode button:focus {
+    outline-color: #a0cfff;
+}
+.dark-mode button {
+    background: #71c145;
+    color: #181824;
+}
+.dark-mode button:hover, .dark-mode button:focus {
+    background: #569c36;
+}
+.container {
+    max-width: 340px;
+    margin: 32px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.09);
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+input, button {
+    font-size: 1.06em;
+    margin-top: 2px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+button {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 8px;
+    transition: background 0.15s;
+}
+button:hover, button:focus {
+    background: #218838;
+}
+#result {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+@media (max-width: 480px) {
+    .container {
+        max-width: 98vw;
+        padding: 18px 4vw;
+    }
+    input, button {
+        font-size: 1em;
+        padding: 9px;
+    }
+}
+.dark-mode {
+    background: #181824;
+    color: #fafafa;
+}
+.dark-mode .container {
+    background: #282841;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+}
+.dark-mode input, .dark-mode button {
+    background: #333355;
+    color: #fafafa;
+    border: 1px solid #444466;
+}
+.dark-mode button {
+    background: #71c145;
+    color: #181824;
+}
+.dark-mode button:hover, .dark-mode button:focus {
+    background: #569c36;
+}
